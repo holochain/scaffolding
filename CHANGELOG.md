@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## \[[0.700.2](https://github.com/holochain/scaffolding/compare/v0.700.1...v0.700.2)\] - 2026-12-04
+
+### Features
+
+- Upgrade to holochain v0.7.2
+
+### Bug Fixes
+
+- Temporarily pin iroh and iroh-relay
+  - 1.4 is incompatible with 1.6 and it's not pinned in kitsune2
+
 ## \[[0.700.1](https://github.com/holochain/scaffolding/compare/v0.700.0...v0.700.1)\] - 2026-10-22
 
 ### Features
