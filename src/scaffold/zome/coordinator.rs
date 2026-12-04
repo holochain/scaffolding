@@ -43,6 +43,8 @@ holochain_serialized_bytes = {{ workspace = true }}
 
 [dev-dependencies]
 holochain = {{ workspace = true, features = ["wasmer-sys-cranelift", "test_utils"] }}
+iroh = "=1.4"
+iroh-relay = "=1.4"
 tokio = {{ workspace = true }}
 "#,
     )
