@@ -1381,7 +1381,7 @@ dependencies = [
 
 [[package]]
 name = "holochain_scaffolding_cli"
-version = "0.700.1"
+version = "0.700.2"
 dependencies = [
  "anyhow",
  "build-fs-tree",
